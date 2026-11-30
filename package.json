@@ -21,7 +21,7 @@
     "eslint": "^9.39.2",
     "nuxt": "^3.20.2",
     "sass": "^1.97.1",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "overrides": {
     "vite": "npm:rolldown-vite@latest"
