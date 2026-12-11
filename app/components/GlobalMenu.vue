@@ -82,7 +82,7 @@ const setMode = (mode: 'light' | 'dark' | 'system') => {
         </li>
       </ul>
 
-      <UButtonGroup class="flex justify-center mt-4">
+      <UFieldGroup class="flex justify-center mt-4">
         <UButton
           color="neutral"
           :variant="colorMode.preference ==='system' ? 'subtle' : 'outline'"
@@ -101,7 +101,7 @@ const setMode = (mode: 'light' | 'dark' | 'system') => {
           icon="lucide:moon"
           @click="setMode('dark')"
         />
-      </UButtonGroup>
+      </UFieldGroup>
     </nav>
   </div>
 </template>
