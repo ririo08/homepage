@@ -20,7 +20,7 @@
     "@vueuse/nuxt": "^15.1.0",
     "eslint": "^10.17.0",
     "nuxt": "^4.7.1",
-    "sass": "^1.109.0",
+    "sass": "^2.3.0",
     "typescript": "^7.0.2"
   },
   "overrides": {
