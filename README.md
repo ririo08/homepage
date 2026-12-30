@@ -17,6 +17,14 @@ $ bun start
 $ bun generate
 ```
 
+## Dependency and type-checking notes
+
+The pull-request check uses Bun 1.5.0 and a frozen lockfile. Run `bun run lint` and `bun run typecheck` before generating.
+
+The native TypeScript 7 compiler is installed as `@typescript/native` (the `tsc` command). ESLint and Vue/Nuxt tooling still use the TypeScript 6 compatibility API under the `typescript` alias, as described in the [official TypeScript migration guide](https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/#running-side-by-side-with-typescript-60).
+
+The `minimatch`, `node-forge`, and `tar` overrides keep transitive dependencies on patched releases. Remove an override only once upstream dependency ranges resolve to safe versions and `bun audit` confirms the result.
+
 For detailed explanation on how things work, check out the [documentation](https://nuxtjs.org).
 
 ## Special Directories

@@ -10,20 +10,27 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "lint": "bun eslint . --cache",
-    "lint:fix": "bun lint --fix"
+    "lint:fix": "bun lint --fix",
+    "typecheck": "nuxt typecheck"
   },
   "devDependencies": {
     "@nuxt/devtools": "^4.4.0",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/ui": "^4.13.3",
     "@types/node": "^26.6.12",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "@vueuse/nuxt": "^15.1.0",
     "eslint": "^10.17.0",
     "nuxt": "^4.7.1",
     "sass": "^2.3.0",
-    "typescript": "^7.1.2"
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vue-tsc": "^3.4.5"
   },
   "overrides": {
-    "vite": "npm:rolldown-vite@latest"
-  }
+    "vite": "npm:rolldown-vite@latest",
+    "minimatch": "^11.0.31",
+    "node-forge": "^1.6.0",
+    "tar": "^8.2.3"
+  },
+  "packageManager": "bun@1.5.0"
 }
