@@ -8,11 +8,11 @@ const updatedMovies = ref([
 <template>
   <section>
     <h2 class="text-xl font-bold text-center text-primary-500">
-      最新の動画
+      最新の動画 / 2027
     </h2>
     <div class="px-4 md:px-10 py-2">
       <iframe
-        src="https://www.youtube.com/embed/videoseries?list=PL_KrJ2Q-UZsEKOIT5Hgrx91ynT84tRG6t"
+        src="https://www.youtube.com/embed/videoseries?list=PLGN9bFkYEikQ"
         class="aspect-video w-full"
         frameborder="0"
         allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
